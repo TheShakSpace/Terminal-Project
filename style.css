@@ -1,0 +1,126 @@
+/* Layout */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #111;
+  font-family: Menlo, Monaco, 'Courier New', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 90%;
+  height: 85vh;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  border: 1px solid #222;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Terminal */
+.terminal {
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow-y: auto;
+}
+
+/* Mac title bar */
+.terminal-header {
+  display: flex;
+  align-items: center;
+  background-color: #222;
+  padding: 6px 10px;
+  border-bottom: 1px solid #333;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  margin-right: 15px;
+}
+
+.buttons span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.close { background-color: #ff5f57; }
+.minimize { background-color: #ffbd2e; }
+.zoom { background-color: #28c840; }
+
+.title {
+  color: #aaa;
+  font-size: 14px;
+  user-select: none;
+}
+
+#output {
+  flex-grow: 1;
+  padding: 15px;
+  color: #fff;
+  font-size: 14px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+}
+
+.prompt {
+  color: #00ff9f;
+  margin-right: 6px;
+}
+
+.input-line {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+}
+
+#command-input {
+  flex-grow: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 14px;
+}
+
+/* Blinking cursor (realistic typing feel) */
+#command-input::placeholder {
+  color: #555;
+}
+
+/* Info / Learning panel */
+.info-panel {
+  background-color: #181818;
+  color: #ddd;
+  padding: 20px;
+  overflow-y: auto;
+  border-left: 1px solid #333;
+}
+
+.info-panel h2 {
+  color: #00ff9f;
+  font-weight: 600;
+  border-bottom: 1px solid #333;
+  padding-bottom: 6px;
+}
+
+#info-content p {
+  margin: 10px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+code {
+  background-color: #222;
+  padding: 3px 5px;
+  border-radius: 4px;
+  color: #00ff9f;
+}

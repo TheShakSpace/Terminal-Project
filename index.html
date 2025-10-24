@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mac Terminal Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Left: Mac Terminal -->
+    <div class="terminal">
+      <div class="terminal-header">
+        <div class="buttons">
+          <span class="close"></span>
+          <span class="minimize"></span>
+          <span class="zoom"></span>
+        </div>
+        <div class="title">shakshi@macbook — bash</div>
+      </div>
+
+      <div id="output"></div>
+      <div class="input-line">
+        <span class="prompt">shakshi@macbook ~ %</span>
+        <input type="text" id="command-input" autofocus autocomplete="off">
+      </div>
+    </div>
+
+    <!-- Right: Learning panel -->
+    <div class="info-panel">
+      <h2>📘 Command Tutor</h2>
+      <div id="info-content">
+        <p>Welcome to <strong>Mac Terminal Practice</strong>!</p>
+        <p>Type <code>help</code> to see all available commands.</p>
+        <p>You can practice macOS + Git commands here.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,426 @@
+{
+  "help": {
+    "response": "Available commands:\n  help         — List all available commands\n  clear        — Clear terminal\n  ls           — List directory contents\n  pwd          — Print working directory\n  mkdir        — Create a folder\n  cd           — Change directory\n  git init     — Initialize a git repo\n  git status   — Show git status\n  git add      — Stage files\n  git commit   — Commit changes\n  touch        — Create a file\n  rm           — Remove files or directories\n  cp           — Copy files or directories\n  mv           — Move or rename files or directories\n  cat          — Display file contents\n  echo         — Display a line of text\n  grep         — Search for patterns in files\n  find         — Search for files in a directory hierarchy\n  chmod        — Change file permissions\n  chown        — Change file owner and group\n  ps           — Report a snapshot of current processes\n  kill         — Send a signal to a process\n  top          — Display Linux processes\n  df           — Report file system disk space usage\n  du           — Estimate file space usage\n  tar          — Archive files\n  gzip         — Compress files\n  unzip        — Extract compressed files\n  wget         — Download files from the web\n  curl         — Transfer data from or to a server\n  ssh          — Secure shell connection\n  scp          — Secure copy\n  rsync        — Remote file sync\n  history      — Command history\n  alias        — Create command aliases\n  export       — Set environment variables\n  source       — Execute commands from a file\n  which        — Locate a command\n  man          — Display manual pages\n  info         — Read info documents\n  apt-get      — Package management (Ubuntu)\n  brew         — Package manager (macOS)\n  npm          — Node package manager\n  pip          — Python package installer\n  python       — Run Python interpreter\n  node         — Run Node.js\n  java         — Run Java applications\n  gcc          — GNU C compiler\n  make         — Build automation tool\n  docker       — Container platform\n  kubectl      — Kubernetes command-line tool\n  aws          — AWS CLI\n  git clone    — Clone a repository\n  git pull     — Fetch and merge changes\n  git push     — Push commits\n  git branch   — List or create branches\n  git merge    — Merge branches\n  git log      — Show commit logs",
+    "info": "Use <code>help</code> to see the list of available commands and their functions. This helps you learn what commands are available in the terminal."
+  },
+  "clear": {
+    "response": "",
+    "info": "The <code>clear</code> command clears the terminal screen, providing a clean workspace. Useful for organizing your terminal output."
+  },
+  "ls": {
+    "response": "index.html   style.css   script.js   assets/",
+    "info": "The <code>ls</code> command lists files and directories in the current folder. Use options like <code>-l</code> for detailed listing or <code>-a</code> for hidden files."
+  },
+  "pwd": {
+    "response": "/Users/shakshi/Desktop/project",
+    "info": "The <code>pwd</code> command prints your current working directory. Essential for knowing where you are in the file system."
+  },
+  "mkdir": {
+    "response": "mkdir: missing operand\nTry 'mkdir --help' for more information.",
+    "info": "The <code>mkdir</code> command creates a new folder. Usage: <code>mkdir foldername</code>. It can create multiple directories with <code>-p</code> option."
+  },
+  "mkdir [foldername]": {
+    "response": "Folder '{foldername}' created successfully.",
+    "info": "You created a folder named '{foldername}'. The <code>mkdir</code> command is fundamental for organizing your files. You can now <code>cd {foldername}</code> to enter it or <code>ls</code> to see it listed."
+  },
+  "cd": {
+    "response": "cd: missing argument\nUsage: cd [directory]",
+    "info": "The <code>cd</code> command changes the current working directory. Without arguments, it takes you to your home directory."
+  },
+  "cd [directory]": {
+    "response": "Changed directory to '{directory}'.",
+    "info": "You navigated to '{directory}'. Use <code>pwd</code> to confirm your location. <code>cd ..</code> goes up one level, <code>cd ~</code> goes to home."
+  },
+  "touch": {
+    "response": "touch: missing file operand\nTry 'touch --help' for more information.",
+    "info": "The <code>touch</code> command creates an empty file or updates the timestamp of an existing file."
+  },
+  "touch [filename]": {
+    "response": "File '{filename}' created successfully.",
+    "info": "You created a file named '{filename}'. Use <code>echo 'content' > {filename}</code> to add content or <code>cat {filename}</code> to view it."
+  },
+  "rm": {
+    "response": "rm: missing operand\nTry 'rm --help' for more information.",
+    "info": "The <code>rm</code> command removes files or directories. Use <code>-r</code> for directories, <code>-f</code> to force deletion."
+  },
+  "rm [filename]": {
+    "response": "File '{filename}' removed successfully.",
+    "info": "You deleted '{filename}'. Be careful with <code>rm</code> as deleted files are usually not recoverable. Use <code>rm -i</code> for confirmation prompts."
+  },
+  "cp": {
+    "response": "cp: missing file operand\nTry 'cp --help' for more information.",
+    "info": "The <code>cp</code> command copies files or directories. Use <code>-r</code> for directories."
+  },
+  "cp [source] [destination]": {
+    "response": "Copied '{source}' to '{destination}'.",
+    "info": "You copied '{source}' to '{destination}'. This creates a duplicate. Use <code>mv</code> if you want to move instead of copy."
+  },
+  "mv": {
+    "response": "mv: missing file operand\nTry 'mv --help' for more information.",
+    "info": "The <code>mv</code> command moves or renames files or directories."
+  },
+  "mv [source] [destination]": {
+    "response": "Moved '{source}' to '{destination}'.",
+    "info": "You moved '{source}' to '{destination}'. If destination is a new name in the same directory, it renames the file."
+  },
+  "cat": {
+    "response": "cat: missing file operand\nTry 'cat --help' for more information.",
+    "info": "The <code>cat</code> command displays file contents. Use <code>less</code> or <code>more</code> for large files."
+  },
+  "cat [filename]": {
+    "response": "Contents of '{filename}':\n[File content would be displayed here]",
+    "info": "You viewed the contents of '{filename}'. <code>cat</code> concatenates and displays files. Use <code>head</code> or <code>tail</code> for partial viewing."
+  },
+  "echo": {
+    "response": "echo: missing operand\nTry 'echo --help' for more information.",
+    "info": "The <code>echo</code> command displays a line of text. Often used in scripts or with redirection."
+  },
+  "echo [text]": {
+    "response": "{text}",
+    "info": "You echoed '{text}'. <code>echo</code> is useful for displaying variables or messages in scripts. Combine with <code>>></code> to append to files."
+  },
+  "grep": {
+    "response": "grep: missing operand\nTry 'grep --help' for more information.",
+    "info": "The <code>grep</code> command searches for patterns in files. Use <code>-r</code> for recursive search, <code>-i</code> for case-insensitive."
+  },
+  "grep [pattern] [file]": {
+    "response": "Found '{pattern}' in '{file}':\n[Matching lines would be displayed here]",
+    "info": "You searched for '{pattern}' in '{file}'. <code>grep</code> is powerful for finding text. Learn regex for advanced patterns."
+  },
+  "find": {
+    "response": "find: missing argument\nTry 'find --help' for more information.",
+    "info": "The <code>find</code> command searches for files in a directory hierarchy. Use <code>-name</code> for filename matching."
+  },
+  "find [path] -name [filename]": {
+    "response": "Found files matching '{filename}' in '{path}':\n[File paths would be listed here]",
+    "info": "You searched for '{filename}' in '{path}'. <code>find</code> can locate files by name, size, date, etc. Combine with <code>-exec</code> for actions."
+  },
+  "chmod": {
+    "response": "chmod: missing operand\nTry 'chmod --help' for more information.",
+    "info": "The <code>chmod</code> command changes file permissions. Use octal (e.g., 755) or symbolic (e.g., +x) notation."
+  },
+  "chmod [permissions] [file]": {
+    "response": "Changed permissions of '{file}' to '{permissions}'.",
+    "info": "You set permissions on '{file}' to '{permissions}'. Permissions control read (r), write (w), execute (x) for user, group, others."
+  },
+  "chown": {
+    "response": "chown: missing operand\nTry 'chown --help' for more information.",
+    "info": "The <code>chown</code> command changes file owner and group. Usually requires root privileges."
+  },
+  "chown [owner] [file]": {
+    "response": "Changed owner of '{file}' to '{owner}'.",
+    "info": "You changed the owner of '{file}' to '{owner}'. This affects file access permissions. Use <code>chgrp</code> for group changes."
+  },
+  "ps": {
+    "response": "  PID TTY          TIME CMD\n 1234 pts/0    00:00:00 bash\n 5678 pts/0    00:00:00 ps",
+    "info": "The <code>ps</code> command reports current processes. Use <code>ps aux</code> for detailed info, <code>top</code> or <code>htop</code> for real-time monitoring."
+  },
+  "kill": {
+    "response": "kill: usage: kill [-s sigspec | -n signum | -sigspec] pid | jobspec ... or kill -l [sigspec]",
+    "info": "The <code>kill</code> command sends signals to processes. Default is SIGTERM (15). Use <code>-9</code> for SIGKILL to force termination."
+  },
+  "kill [pid]": {
+    "response": "Sent SIGTERM to process {pid}.",
+    "info": "You sent a termination signal to process {pid}. Check with <code>ps</code> if it stopped. Use <code>kill -9 {pid}</code> to force kill."
+  },
+  "top": {
+    "response": "top - 12:34:56 up 1 day, 2:34, 1 user, load average: 0.00, 0.01, 0.05\nTasks: 100 total, 1 running, 99 sleeping, 0 stopped, 0 zombie\n%Cpu(s): 0.0 us, 0.0 sy, 0.0 ni, 100.0 id, 0.0 wa, 0.0 hi, 0.0 si, 0.0 st\nMiB Mem :  1024.0 total,   512.0 free,   256.0 used,   256.0 buff/cache\nMiB Swap:  2048.0 total,  2048.0 free,     0.0 used.   768.0 avail Mem\n\n  PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND\n 1234 user      20   0   12345   2345   1234 S   0.0   0.1   0:00.01 bash",
+    "info": "The <code>top</code> command displays real-time system processes. Press 'q' to quit. Use <code>htop</code> for a more user-friendly version."
+  },
+  "df": {
+    "response": "Filesystem     1K-blocks    Used Available Use% Mounted on\n/dev/sda1        1024000  512000    512000  50% /",
+    "info": "The <code>df</code> command reports file system disk space usage. Use <code>-h</code> for human-readable format."
+  },
+  "du": {
+    "response": "du: missing operand\nTry 'du --help' for more information.",
+    "info": "The <code>du</code> command estimates file space usage. Use <code>-h</code> for human-readable, <code>-s</code> for summary."
+  },
+  "du [directory]": {
+    "response": "Disk usage for '{directory}':\n[Size information would be displayed here]",
+    "info": "You checked disk usage for '{directory}'. <code>du</code> helps identify large files or directories consuming space."
+  },
+  "tar": {
+    "response": "tar: You must specify one of the '-Acdtrux', '--delete' or '--test-label' options\nTry 'tar --help' for more information.",
+    "info": "The <code>tar</code> command archives files. Use <code>-c</code> to create, <code>-x</code> to extract, <code>-f</code> for file, <code>-z</code> for gzip."
+  },
+  "tar -czf [archive].tar.gz [files]": {
+    "response": "Created archive '{archive}.tar.gz' with specified files.",
+    "info": "You created a compressed archive. Use <code>tar -xzf {archive}.tar.gz</code> to extract. Archiving helps organize and compress files."
+  },
+  "gzip": {
+    "response": "gzip: compressed data not written to a terminal. Use -f to force compression.",
+    "info": "The <code>gzip</code> command compresses files. Use <code>gunzip</code> to decompress. Often combined with <code>tar</code>."
+  },
+  "gzip [file]": {
+    "response": "Compressed '{file}' to '{file}.gz'.",
+    "info": "You compressed '{file}'. Compression reduces file size for storage or transfer. Use <code>gunzip {file}.gz</code> to restore."
+  },
+  "unzip": {
+    "response": "unzip: missing file operand\nTry 'unzip --help' for more information.",
+    "info": "The <code>unzip</code> command extracts compressed zip archives."
+  },
+  "unzip [archive].zip": {
+    "response": "Extracted files from '{archive}.zip'.",
+    "info": "You extracted '{archive}.zip'. Zip files are common for sharing multiple files. Use <code>zip -r archive.zip files/</code> to create."
+  },
+  "wget": {
+    "response": "wget: missing URL\nUsage: wget [OPTION]... [URL]...",
+    "info": "The <code>wget</code> command downloads files from the web. Use <code>-O filename</code> to specify output name."
+  },
+  "wget [url]": {
+    "response": "Downloaded file from '{url}'.",
+    "info": "You downloaded a file from '{url}'. <code>wget</code> is useful for fetching resources. Use <code>curl</code> for more advanced transfers."
+  },
+  "curl": {
+    "response": "curl: try 'curl --help' or 'curl --manual' for more information",
+    "info": "The <code>curl</code> command transfers data from or to a server. Supports HTTP, FTP, etc. Use <code>-o</code> to save output."
+  },
+  "curl [url]": {
+    "response": "Fetched data from '{url}':\n[Response content would be displayed here]",
+    "info": "You fetched data from '{url}' using <code>curl</code>. It's versatile for APIs and downloads. Add <code>-s</code> for silent mode."
+  },
+  "ssh": {
+    "response": "ssh: missing hostname\nUsage: ssh [user@]hostname [command]",
+    "info": "The <code>ssh</code> command provides secure shell access to remote machines. Use key-based authentication for security."
+  },
+  "ssh [user]@[host]": {
+    "response": "Connected to {host} as {user}.",
+    "info": "You initiated an SSH connection to {host}. SSH encrypts your connection. Use <code>scp</code> for file transfers over SSH."
+  },
+  "scp": {
+    "response": "scp: missing file operand\nTry 'scp --help' for more information.",
+    "info": "The <code>scp</code> command securely copies files between hosts. Syntax: <code>scp source destination</code>."
+  },
+  "scp [source] [destination]": {
+    "response": "Copied '{source}' to '{destination}' securely.",
+    "info": "You securely copied '{source}' to '{destination}'. <code>scp</code> uses SSH for encryption. Use <code>rsync</code> for efficient syncing."
+  },
+  "rsync": {
+    "response": "rsync: missing operand\nTry 'rsync --help' for more information.",
+    "info": "The <code>rsync</code> command synchronizes files efficiently. Use <code>-a</code> for archive mode, <code>-v</code> for verbose."
+  },
+  "rsync [source] [destination]": {
+    "response": "Synchronized '{source}' to '{destination}'.",
+    "info": "You synchronized '{source}' to '{destination}' with <code>rsync</code>. It only transfers differences, making it efficient for backups."
+  },
+  "history": {
+    "response": "    1  ls\n    2  cd project\n    3  git status\n    4  history",
+    "info": "The <code>history</code> command shows your command history. Use <code>!<number></code> to repeat a command, or <code>!!</code> for the last one."
+  },
+  "alias": {
+    "response": "alias: missing alias name\nTry 'alias --help' for more information.",
+    "info": "The <code>alias</code> command creates shortcuts for commands. Example: <code>alias ll='ls -l'</code>. Add to ~/.bashrc for permanence."
+  },
+  "alias [name]='[command]'": {
+    "response": "Created alias '{name}' for '{command}'.",
+    "info": "You created an alias '{name}' for '{command}'. Aliases save typing. Use <code>unalias {name}</code> to remove."
+  },
+  "export": {
+    "response": "export: missing variable name\nTry 'export --help' for more information.",
+    "info": "The <code>export</code> command sets environment variables. Example: <code>export PATH=$PATH:/new/path</code>."
+  },
+  "export [var]=[value]": {
+    "response": "Exported '{var}' with value '{value}'.",
+    "info": "You set environment variable '{var}' to '{value}'. Exported variables are available to child processes."
+  },
+  "source": {
+    "response": "source: missing file operand\nTry 'source --help' for more information.",
+    "info": "The <code>source</code> command executes commands from a file in the current shell. Often used for configuration files."
+  },
+  "source [file]": {
+    "response": "Sourced commands from '{file}'.",
+    "info": "You executed commands from '{file}' in the current shell. Useful for loading environment or function definitions."
+  },
+  "which": {
+    "response": "which: missing operand\nTry 'which --help' for more information.",
+    "info": "The <code>which</code> command locates the executable file for a command. Shows which version is being used."
+  },
+  "which [command]": {
+    "response": "Located '{command}' at: /usr/bin/{command}",
+    "info": "The executable for '{command}' is at '/usr/bin/{command}'. This helps identify which version or location is active."
+  },
+  "man": {
+    "response": "man: missing manual page\nTry 'man --help' for more information.",
+    "info": "The <code>man</code> command displays manual pages for commands. Press 'q' to quit. Use <code>man -k keyword</code> to search."
+  },
+  "man [command]": {
+    "response": "Displaying manual page for '{command}':\n[Manual content would be shown here]",
+    "info": "You viewed the manual for '{command}'. Manuals provide detailed usage information. Use <code>tldr {command}</code> for simplified versions."
+  },
+  "info": {
+    "response": "info: missing info page\nTry 'info --help' for more information.",
+    "info": "The <code>info</code> command reads info documents, similar to man pages but with hyperlinks. Navigate with arrow keys."
+  },
+  "info [topic]": {
+    "response": "Displaying info page for '{topic}':\n[Info content would be shown here]",
+    "info": "You accessed info documentation for '{topic}'. Info pages are more detailed than man pages for some GNU tools."
+  },
+  "apt-get": {
+    "response": "apt-get: missing command\nTry 'apt-get --help' for more information.",
+    "info": "The <code>apt-get</code> command manages packages on Debian/Ubuntu. Use <code>apt</code> for simpler syntax in newer versions."
+  },
+  "apt-get install [package]": {
+    "response": "Installed '{package}' successfully.",
+    "info": "You installed '{package}' using apt-get. Package managers help install and update software. Use <code>apt-get update</code> first."
+  },
+  "brew": {
+    "response": "brew: missing command\nTry 'brew --help' for more information.",
+    "info": "The <code>brew</code> command is the package manager for macOS. Use <code>brew install package</code> to install software."
+  },
+  "brew install [package]": {
+    "response": "Installed '{package}' with Homebrew.",
+    "info": "You installed '{package}' using Homebrew. It's essential for managing software on macOS. Update with <code>brew update</code>."
+  },
+  "npm": {
+    "response": "npm: missing command\nTry 'npm --help' for more information.",
+    "info": "The <code>npm</code> command manages Node.js packages. Use <code>npm init</code> to start a project, <code>npm install</code> for dependencies."
+  },
+  "npm install [package]": {
+    "response": "Installed npm package '{package}'.",
+    "info": "You installed '{package}' via npm. Node Package Manager handles JavaScript dependencies. Use <code>--save</code> to add to package.json."
+  },
+  "pip": {
+    "response": "pip: missing command\nTry 'pip --help' for more information.",
+    "info": "The <code>pip</code> command installs Python packages. Use <code>pip install package</code> or <code>pip3</code> for Python 3."
+  },
+  "pip install [package]": {
+    "response": "Installed Python package '{package}'.",
+    "info": "You installed '{package}' with pip. It's the standard package installer for Python. Use virtual environments for isolation."
+  },
+  "python": {
+    "response": "Python 3.9.7 (default, Sep 10 2021, 14:59:43)\n[GCC 11.2.0] on linux\nType \"help\", \"copyright\", \"credits\" or \"license\" for more information.\n>>> ",
+    "info": "The <code>python</code> command starts the Python interpreter. Use <code>python3</code> explicitly for Python 3. Type <code>exit()</code> to quit."
+  },
+  "python [script].py": {
+    "response": "Executed '{script}.py'.\n[Script output would be displayed here]",
+    "info": "You ran the Python script '{script}.py'. Python is versatile for automation, data analysis, and more. Check syntax with <code>python -m py_compile {script}.py</code>."
+  },
+  "node": {
+    "response": "Welcome to Node.js v16.14.0.\nType \".help\" for more information.\n> ",
+    "info": "The <code>node</code> command starts the Node.js runtime. Use it to run JavaScript files or enter REPL mode. Type <code>.exit</code> to quit."
+  },
+  "node [script].js": {
+    "response": "Executed '{script}.js'.\n[Script output would be displayed here]",
+    "info": "You ran the Node.js script '{script}.js'. Node.js enables server-side JavaScript. Use <code>npm</code> to manage dependencies."
+  },
+  "javac": {
+    "response": "javac: no source files\nUsage: javac <options> <source files>",
+    "info": "The <code>javac</code> command compiles Java source files into bytecode. Use <code>javac filename.java</code> to compile a Java file."
+  },
+  "javac [filename]": {
+    "response": "Compiled '{filename}' to '{basename}.class'. Now run with <code>java {basename}</code>.",
+    "info": "You compiled '{filename}' into bytecode. The <code>javac</code> compiler translates Java source to class files. To execute, use <code>java {basename}</code> (without .java extension)."
+  },
+  "java": {
+    "response": "java: missing operand\nTry 'java --help' for more information.",
+    "info": "The <code>java</code> command runs Java applications. Compile with <code>javac</code> first. Use <code>-jar</code> for JAR files."
+  },
+  "java [class]": {
+    "response": "Executed Java class '{class}'.",
+    "info": "You ran the Java class '{class}'. Java is platform-independent. Use <code>javac {class}.java</code> to compile before running."
+  },
+  "gcc": {
+    "response": "gcc: fatal error: no input files\ncompilation terminated.",
+    "info": "The <code>gcc</code> command compiles C programs. Use <code>gcc file.c -o output</code> to specify output file."
+  },
+  "gcc [file].c -o [output]": {
+    "response": "Compiled '{file}.c' to '{output}'.",
+    "info": "You compiled '{file}.c' into '{output}' using GCC. C is a low-level language for system programming. Use <code>./{output}</code> to run."
+  },
+  "make": {
+    "response": "make: *** No targets specified and no makefile found.  Stop.",
+    "info": "The <code>make</code> command builds projects using Makefiles. Create a <code>Makefile</code> to define build rules."
+  },
+  "make [target]": {
+    "response": "Built target '{target}'.",
+    "info": "You executed the '{target}' build rule. Make automates compilation and linking. Learn Makefile syntax for complex projects."
+  },
+  "docker": {
+    "response": "docker: missing command\nTry 'docker --help' for more information.",
+    "info": "The <code>docker</code> command manages containers. Use <code>docker run image</code> to start containers, <code>docker build</code> to create images."
+  },
+  "docker run [image]": {
+    "response": "Started container from image '{image}'.",
+    "info": "You ran a container from '{image}'. Docker containers package applications with dependencies. Use <code>docker ps</code> to list running containers."
+  },
+  "kubectl": {
+    "response": "kubectl: missing command\nTry 'kubectl --help' for more information.",
+    "info": "The <code>kubectl</code> command controls Kubernetes clusters. Use <code>kubectl get pods</code> to list pods, <code>kubectl apply -f file.yaml</code> to deploy."
+  },
+  "kubectl get pods": {
+    "response": "NAME      READY   STATUS    RESTARTS   AGE\napp-pod   1/1     Running   0          5m",
+    "info": "You listed Kubernetes pods. Kubernetes orchestrates containerized applications. Learn about deployments, services, and configs."
+  },
+  "aws": {
+    "response": "aws: missing command\nTry 'aws --help' for more information.",
+    "info": "The <code>aws</code> command interacts with AWS services. Configure with <code>aws configure</code>. Use <code>aws s3 ls</code> for S3 buckets."
+  },
+  "aws s3 ls": {
+    "response": "2023-01-01 12:00:00 my-bucket\n2023-01-02 13:00:00 another-bucket",
+    "info": "You listed S3 buckets. AWS CLI manages cloud resources. Use <code>aws ec2 describe-instances</code> for EC2 instances."
+  },
+  "git init": {
+    "response": "Initialized empty Git repository in /Users/shakshi/Desktop/project/.git/",
+    "info": "The <code>git init</code> command creates a new Git repository. This sets up version control for your project."
+  },
+  "git status": {
+    "response": "On branch main\nNo commits yet\nnothing to commit, working tree clean",
+    "info": "The <code>git status</code> command shows the state of the working directory and staging area. It tells you what's staged, modified, or untracked."
+  },
+  "git add": {
+    "response": "git add: missing operand\nTry 'git add --help' for more information.",
+    "info": "The <code>git add</code> command adds file changes to be included in the next commit. Use <code>git add .</code> to add all changes."
+  },
+  "git add [file]": {
+    "response": "Added '{file}' to staging area.",
+    "info": "You staged '{file}' for commit. Staging allows you to choose which changes to include. Use <code>git reset {file}</code> to unstage."
+  },
+  "git commit": {
+    "response": "git commit: missing commit message\nTry 'git commit --help' for more information.",
+    "info": "The <code>git commit</code> command records the staged changes permanently. Always include a descriptive message with <code>-m</code>."
+  },
+  "git commit -m [message]": {
+    "response": "[main (root-commit) 123abc4] {message}\n 1 file changed, 10 insertions(+)\n create mode 100644 index.html",
+    "info": "You committed changes with message '{message}'. Commits create snapshots of your project. Use <code>git log</code> to view history."
+  },
+  "git clone": {
+    "response": "git clone: missing repository\nTry 'git clone --help' for more information.",
+    "info": "The <code>git clone</code> command copies a repository from a remote source. Use <code>git clone url</code> to download projects."
+  },
+  "git clone [url]": {
+    "response": "Cloned repository from '{url}'.",
+    "info": "You cloned the repository from '{url}'. Cloning downloads the entire project history. Use <code>cd repo-name</code> to enter the cloned directory."
+  },
+  "git pull": {
+    "response": "Already up to date.",
+    "info": "The <code>git pull</code> command fetches and merges changes from the remote repository. It combines <code>git fetch</code> and <code>git merge</code>."
+  },
+  "git push": {
+    "response": "git push: missing repository argument\nTry 'git push --help' for more information.",
+    "info": "The <code>git push</code> command uploads local commits to a remote repository. Set up a remote with <code>git remote add origin url</code>."
+  },
+  "git push origin main": {
+    "response": "Enumerating objects: 5, done.\nCounting objects: 100% (5/5), done.\nWriting objects: 100% (5/5), 456 bytes | 456.00 KiB/s, done.\nTotal 5 (delta 0), reused 0 (delta 0), pack-reused 0\nTo github.com:user/repo.git\n * [new branch]      main -> main",
+    "info": "You pushed commits to the remote repository. Pushing shares your changes with others. Use <code>git pull</code> to get updates."
+  },
+  "git branch": {
+    "response": "* main",
+    "info": "The <code>git branch</code> command lists branches. The asterisk shows the current branch. Use <code>git branch new-branch</code> to create."
+  },
+  "git branch [name]": {
+    "response": "Created branch '{name}'.",
+    "info": "You created a new branch '{name}'. Branches allow parallel development. Switch with <code>git checkout {name}</code> or <code>git switch {name}</code>."
+  },
+  "git merge": {
+    "response": "git merge: missing commit\nTry 'git merge --help' for more information.",
+    "info": "The <code>git merge</code> command combines changes from different branches. Ensure you're on the target branch before merging."
+  },
+  "git merge [branch]": {
+    "response": "Merged '{branch}' into current branch.",
+    "info": "You merged '{branch}' into the current branch. Merging combines histories. Resolve conflicts if they occur during merge."
+  },
+  "git log": {
+    "response": "commit 123abc456def789 (HEAD -> main)\nAuthor: User <user@example.com>\nDate:   Mon Jan 1 12:00:00 2023 +0000\n\n    Initial commit\n\n    - Added index.html\n    - Set up basic structure",
+    "info": "The <code>git log</code> command shows commit history. Use <code>--oneline</code> for compact view, <code>--graph</code> for branch visualization."
+  }
+}
